@@ -67,3 +67,5 @@ jobs:
           git commit -m "ci(dev): update qc-service → ${IMAGE_TAG}"
           git pull --rebase origin main
           git push
+
+# trigger dev build

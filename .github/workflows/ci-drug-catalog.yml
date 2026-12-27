@@ -73,3 +73,5 @@ jobs:
           git commit -m "ci(dev): update ${SVC} → ${IMAGE_TAG}"
           git pull --rebase origin main
           git push
+
+# trigger dev build
